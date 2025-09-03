@@ -1,0 +1,73 @@
+@import  "tailwindcss";
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.he {
+  background-image: url("./assets/dherobg.png");
+  background-size: cover;
+  background-position: top;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .he {
+    background-position: top; /* keeps the top part visible */
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+  }
+}
+
+.abtsection {
+  background-image: url("./assets/teddy.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .abtsection {
+    background-position: top; /* keeps the top part visible */
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+  }
+}
+
+.toksect {
+  background-image: url("./assets/toksbg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .toksect {
+    background-position: top; /* keeps the top part visible */
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+  }
+}
+
+.fotsect {
+  background-image: url("./assets/fotbg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .fotsect {
+    background-position: top; /* keeps the top part visible */
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+  }
+}
