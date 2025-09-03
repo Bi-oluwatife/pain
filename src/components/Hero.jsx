@@ -3,7 +3,6 @@ import heropain from '../assets/heropain.png';
 import herobg from '../assets/herobg.png';
 import caheadr from '../assets/caheadr.png';
 import ca from '../assets/ca.png';
-import herothing from '../assets/herothing.png';
 import Header from './Header.jsx'
 
 
