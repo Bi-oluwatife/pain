@@ -14,7 +14,7 @@ function About() {
       <div className='flex flex-col justify-center items-center absolute top-[10vw]'>
         <img src={abtsec} alt="" className='w-[70vw] lg:w-[30vw]' />
         <img src={abtxt} alt="" className='w-[60vw] lg:w-[30vw]' />
-        <a href=""><img src={abtbtn} alt="" className='w-[50vw]' /></a>
+        <a href=""><img src={abtbtn} alt="" className='w-[50vw] lg:w-[30vw]' /></a>
       </div>
 
     </div>
